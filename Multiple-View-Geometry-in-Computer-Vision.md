@@ -1,7 +1,7 @@
+## 소개
 컴퓨터비전 관련 분야인 영상 기하학의 바이블 **Multiple View Geometry in Computer Vision** 위키입니다.
 
-목차
-
+## 목차
 **Introduction**
 
 1. Introduction – a Tour of Multiple View Geometry
@@ -43,10 +43,10 @@
 22. Degenerate Configurations
 
 **PART V : Appendices**
-Appendix 1 Tensor Notation
-Appendix 2 Gaussian (Normal) and χ2 Distributions
-Appendix 3 Parameter Estimation
-Appendix 4 Matrix Properties and Decompositions
-Appendix 5 Least-squares Minimization
-Appendix 6 Iterative Estimation Methods
-Appendix 7 Some Special Plane Projective Transformations
+1. Tensor Notation
+2. Gaussian (Normal) and χ2 Distributions
+3. Parameter Estimation
+4. Matrix Properties and Decompositions
+5. Least-squares Minimization
+6. Iterative Estimation Methods
+7. Some Special Plane Projective Transformations
