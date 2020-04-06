@@ -15,7 +15,7 @@
 
 **PART I: Camera Geometry and Single View Geometry**
 
-6.Camera Models
+6. Camera Models
 7. Computation of the Camera Matrix P
 8. More Single View Geometry
 
